@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# TunerStudio local/personal/debug files
+TunerStudioAppDebug.txt
+std_ms2geno2.log
+project.properties
+project.properties.bkup
+*.bak
+*.tmp
+
+# Media / OS
+*.mp4
+*.mov
+.DS_Store
+Thumbs.db

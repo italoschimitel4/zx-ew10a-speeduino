@@ -1,0 +1,51 @@
+# Citroën ZX 2.0 16V (EW10A) — Calibração Speeduino v0.4 (Etanol E100)
+
+Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
+
+> **Estágio atual:** `v25 (Base Semi-Sequencial)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
+
+---
+
+## Resumo do Setup
+
+| Item | Especificação |
+| :--- | :--- |
+| **Veículo / Motor** | Citroën ZX com mecânica completa C4 2.0 16V Flex (**PSA EW10A**, 100% original, aspirado) |
+| **Injeção / Firmware** | **Speeduino v0.4** (Firmware `2024.02`) — migrado de Semi-Sequencial → **Full Sequential (4 canais)** |
+| **Ignição / Velas** | `Wasted Spark` (bobina Corsa) + velas originais **Bosch `FQR7ME`** |
+| **Bicos / Combustível** | **Bosch Green Giant 42 lb/h** @ 3,5 bar (~45,3 lb/h efetivos) — **Etanol hidratado (E100, `stoich = 8,6`)** |
+| **Sonda Wideband** | **Bosch LSU 4.9** (condicionador `0–5 V = 5,85–11,70 AFR` = `0,680–1,360 λ`) |
+| **Admissão / Lenta** | TBI a cabo + motor de passo (IAC) Xsara Picasso EW10 (`Stepper Closed+Open loop`) |
+| **Escape** | Coletor 4x1 Xsara Picasso + inox 2,5" direto sem catalisador/abafadores |
+| **VVT / Limite de Giro** | VVT desligado no momento \| Corte final **`7.500 RPM`** (`Coolant based`) \| 2-Step **`3.500 RPM`** |
+
+Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00_ficha_tecnica_ZX_EW10A.md)
+
+---
+
+## Estrutura do Repositório
+
+- [`tune/ZX_EW10A_Speeduino.msq`](tune/ZX_EW10A_Speeduino.msq) — Mapa ativo que evolui a cada commit (use `git log -p tune/ZX_EW10A_Speeduino.msq` para inspecionar o diff exato entre qualquer versão).
+- [`historico_msq/`](historico_msq/) — Snapshots `.msq` nomeados de todas as versões (`v25` → `v35b`), prontos para carregar no TunerStudio.
+- [`relatorios/`](relatorios/) — Relatório técnico detalhado de cada etapa de evolução.
+- [`tabelas_ve/`](tabelas_ve/) — Tabelas VE propostas (`.csv`) e auditorias célula a célula.
+- [`datalogs/`](datalogs/) — Todos os 35 DataLogs `.mlg` gravados no carro, organizados por etapa.
+- [`tunerstudio/`](tunerstudio/) — Definição oficial `mainController.ini` (Speeduino 2024.02) e atributos do veículo (`vehicle.properties`).
+- [`scripts/analisar_log.py`](scripts/analisar_log.py) — Script Python para diagnóstico automático de saúde do motor, análise de VE e auditoria de mapas `.msq`.
+
+---
+
+## Linha do Tempo da Evolução (Commits & Tags)
+
+| Tag | Data | Modo | Resumo da Etapa | Relatório | Mapa |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| `v25` | 29/04/2026 | Semi-Seq | Mapa base inicial EW10A E100 (`7.000 RPM`, `2-Step 3.200`) | [01_etapa_v25](relatorios/01_etapa_v25_base_semiseq.md) | [v25](historico_msq/v25_base_semiseq.msq) |
+
+---
+
+## Regras de Segurança Adotadas na Calibração
+
+1. **Saúde primeiro:** todo log é auditado quanto a `Sync Loss`, `Battery V`, `CLT`/`IAT`, mistura pobre em WOT (`> 0,95 λ`) e `Duty Cycle` (`< 85%`).
+2. **Controle rigoroso de VE:** alterações automáticas limitadas a no máximo **`±12%` por iteração** e apenas em células com **`n ≥ 15` amostras** estáveis.
+3. **Ponto de ignição (`advTable1` / `idleAdvValues`):** nunca alterado automaticamente sem validação prévia de VE e aprovação explícita.
+4. **Reprodutibilidade:** cada versão possui tag Git, snapshot `.msq`, relatório técnico e DataLogs `.mlg` correspondentes.
