@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v25 (Base Semi-Sequencial)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
+> **Estágio atual:** `v26 (Corte por CLT + VE até 7.500 RPM)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
 
 ---
 
@@ -40,6 +40,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | Tag | Data | Modo | Resumo da Etapa | Relatório | Mapa |
 | :---: | :---: | :---: | :--- | :--- | :--- |
 | `v25` | 29/04/2026 | Semi-Seq | Mapa base inicial EW10A E100 (`7.000 RPM`, `2-Step 3.200`) | [01_etapa_v25](relatorios/01_etapa_v25_base_semiseq.md) | [v25](historico_msq/v25_base_semiseq.msq) |
+| `v26` | 30/04/2026 | Semi-Seq | Corte por `CLT`, eixo VE até `7.500 RPM` (`83` cél.) e 2-Step `4.000` | [02_etapa_v26](relatorios/02_etapa_v26_protecao_clt_7500rpm.md) | [v26](historico_msq/v26_corte_clt_e_rpm7500.msq) |
 
 ---
 
