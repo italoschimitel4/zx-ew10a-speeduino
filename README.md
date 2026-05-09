@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v29 (Recalibração global VE/AFR)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
+> **Estágio atual:** `v31 (Refino VE + bateria de logs até 6.993 RPM)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
 
 ---
 
@@ -43,6 +43,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | `v26` | 30/04/2026 | Semi-Seq | Corte por `CLT`, eixo VE até `7.500 RPM` (`83` cél.) e 2-Step `4.000` | [02_etapa_v26](relatorios/02_etapa_v26_protecao_clt_7500rpm.md) | [v26](historico_msq/v26_corte_clt_e_rpm7500.msq) |
 | `v27` | 01/05/2026 | Semi-Seq | IAC `63–345`, dwell `3,0 ms`, 2-Step `3.800/3.900 (-9°)` + 8 logs rua | [03_etapa_v27](relatorios/03_etapa_v27_iac_e_2step_3900.md) | [v27](historico_msq/v27_iac_e_2step_3900.msq) |
 | `v29` | 07/05/2026 | Semi-Seq | Recalibração global VE (`256` cél.), AFR (`45` cél.), `+1°` lenta + 3 logs (`6.628 RPM`) | [04_etapa_v29](relatorios/04_etapa_v29_ve_afr_ponto_e_logs_maio.md) | [v29](historico_msq/v29_ve_afr_e_ponto.msq) |
+| `v31` | 09/05/2026 | Semi-Seq | Refino VE (`86` cél.) e AFR (`18` cél.) + 7 logs de rua (`6.993 RPM`) | [05_etapa_v31](relatorios/05_etapa_v31_refino_ve_rua.md) | [v31](historico_msq/v31_refino_ve_rua.msq) |
 
 ---
 
