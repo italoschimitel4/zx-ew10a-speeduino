@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v33d (1º teste de rua Full Seq até 7.052 RPM)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
+> **Estágio atual:** `v33e (Lenta lisa + 19,1 min de rua até 7.303 RPM)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
 
 ---
 
@@ -49,6 +49,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | `v33-seq` | 15/12/2026 | **Full Seq** | **Marco:** Full Sequential comprovado no motor (`Poll level = High`, A/B + 6 logs) | [08_etapa_v33_seq](relatorios/08_etapa_v33_validacao_sequencial.md) | [v33_seq](historico_msq/v33_seq_live_v1.msq) |
 | `v33c` | 15/12/2026 | Full Seq | Restauração IAC 100% `v32` + prova individual dos 4 bicos (`INJ1–INJ4`) | [09_etapa_v33c](relatorios/09_etapa_v33b_v33c_iac_e_bicos.md) | [v33c](historico_msq/v33c_seq_iac_v32.msq) |
 | `v33d` | 15/12/2026 | Full Seq | `+10% VE` margem de rua + 1ª puxada Full Sequential até `7.052 RPM` | [10_etapa_v33d](relatorios/10_etapa_v33d_primeiro_teste_rua.md) | [v33d](historico_msq/v33d_seq_rua.msq) |
+| `v33e` | 15/12/2026 | Full Seq | `idleAdvRPM 2.200`, lenta lisa, diagnóstico vácuo + **19,1 min rua (`7.303 RPM`, `0` Sync Loss)** | [11_etapa_v33e](relatorios/11_etapa_v33e_lenta_lisa_e_rua_19min.md) | [v33e](historico_msq/v33e_seq_lisa.msq) |
 
 ---
 
