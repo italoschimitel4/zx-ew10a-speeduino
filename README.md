@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v33-proposta (Projeto Full Sequential + Auditoria Manual)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
+> **Estágio atual:** `v33-seq (Full Sequential validado ao vivo)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
 
 ---
 
@@ -46,6 +46,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | `v31` | 09/05/2026 | Semi-Seq | Refino VE (`86` cél.) e AFR (`18` cél.) + 7 logs de rua (`6.993 RPM`) | [05_etapa_v31](relatorios/05_etapa_v31_refino_ve_rua.md) | [v31](historico_msq/v31_refino_ve_rua.msq) |
 | `v32` | 13/05/2026 | Semi-Seq | Consolidação `v32` (referência IAC) + script `analisar_log.py` e Diagnóstico v1 | [06_etapa_v32](relatorios/06_etapa_v32_diagnostico_v1.md) | [v32](historico_msq/v32_base_calibracao_ia.msq) |
 | `v33-proposta` | 15/12/2026 | Full Seq *(proj.)* | Proposta `v33` (`Poll level`, higiene manual oficial, platô `7.500 RPM`) + checklist | [07_etapa_v33](relatorios/07_etapa_v33_proposta_seq.md) | [v33](historico_msq/v33_proposta_seq.msq) |
+| `v33-seq` | 15/12/2026 | **Full Seq** | **Marco:** Full Sequential comprovado no motor (`Poll level = High`, A/B + 6 logs) | [08_etapa_v33_seq](relatorios/08_etapa_v33_validacao_sequencial.md) | [v33_seq](historico_msq/v33_seq_live_v1.msq) |
 
 ---
 
