@@ -489,7 +489,7 @@
 <constant name="alternate">"Alternating"</constant>
 <constant name="crkngAddCLTAdv">"No"</constant>
 <constant name="includeAFR">"No"</constant>
-<constant name="hardCutType">"Rolling"</constant>
+<constant name="hardCutType">"Full"</constant>
 <constant name="ignAlgorithm">"MAP"</constant>
 <constant name="indInjAng">"Enabled"</constant>
 <constant digits="1" name="injOpen" units="ms">0.9</constant>
@@ -1053,9 +1053,9 @@
 <constant name="launchEnable">"Yes"</constant>
 <constant name="launchHiLo">"LOW"</constant>
 <constant digits="0" name="lnchSoftLim" units="rpm">3400.0</constant>
-<constant digits="0" name="lnchRetard" units="deg">-4.0</constant>
+<constant digits="0" name="lnchRetard" units="deg">-9.0</constant>
 <constant digits="0" name="lnchHardLim" units="rpm">3500.0</constant>
-<constant digits="0" name="lnchFuelAdd" units="%">15.0</constant>
+<constant digits="0" name="lnchFuelAdd" units="%">25.0</constant>
 <constant digits="2" name="idleKP" units="%">0.09375</constant>
 <constant digits="2" name="idleKI" units="%">0.09375</constant>
 <constant digits="3" name="idleKD" units="%">0.01562</constant>
