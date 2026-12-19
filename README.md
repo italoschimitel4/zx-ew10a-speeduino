@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v35b (VE refinada + 2-Step Full Cut)` — Injeção **Full Sequential (`Poll level = High`)** validada até `7.303 RPM` com `0` perdas de sincronismo, WOT (`5.000–7.500 RPM`) cravado em `0,86–0,88 λ`, aceleração rápida sem cabeçadas e 2-Step em `3.500 RPM`.
+> **Estágio atual:** `v35b-validado — 20,2 min de rua com 0 Sync Loss e WOT 3.000–7.500 RPM cravado`
 
 ---
 
@@ -29,7 +29,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 - [`historico_msq/`](historico_msq/) — Snapshots `.msq` nomeados de todas as versões (`v25` → `v35b`), prontos para carregar no TunerStudio.
 - [`relatorios/`](relatorios/) — Relatório técnico detalhado de cada etapa de evolução.
 - [`tabelas_ve/`](tabelas_ve/) — Tabelas VE propostas (`.csv`) e auditorias célula a célula.
-- [`datalogs/`](datalogs/) — Todos os 35 DataLogs `.mlg` gravados no carro, organizados por etapa.
+- [`datalogs/`](datalogs/) — Todos os 40 DataLogs `.mlg` gravados no carro, organizados por etapa.
 - [`tunerstudio/`](tunerstudio/) — Definição oficial `mainController.ini` (Speeduino 2024.02) e atributos do veículo (`vehicle.properties`).
 - [`scripts/analisar_log.py`](scripts/analisar_log.py) — Script Python para diagnóstico automático de saúde do motor, análise de VE e auditoria de mapas `.msq`.
 
@@ -53,6 +53,8 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | `v34` | 15/12/2026 | Full Seq | **Cura da cabeçada (`AE`)**, VE rua (`82` cél.), 2-Step `3.400/3.500`, partida frio E100 + 2 logs | [12_etapa_v34](relatorios/12_etapa_v34_tipin_2step_frio.md) | [v34](historico_msq/v34_seq_tipin_2step_frio.msq) |
 | `v35` | 15/12/2026 | Full Seq | Ajuste fino VE (`49` cél. `≤ 11,43%`): fecha WOT `3.500–4.000` e cruzeiro `30–36 kPa` | [13_etapa_v35](relatorios/13_etapa_v35_refino_ve_wot_cravado.md) | [v35](historico_msq/v35_seq_refino_ve.msq) |
 | `v35b` | 16/12/2026 | Full Seq | **Atual:** VE `v35` + **2-Step mais forte** (`Full` cut, `-9°`, `+25% fuel`), ponto intocado | [14_etapa_v35b](relatorios/14_etapa_v35b_2step_full_cut.md) | [v35b](historico_msq/v35b_seq_2step_full.msq) |
+
+| `v35b-validado` | 19/12/2026 | Full Seq | 5 novos logs (**20,2 min rua**, `7.146 RPM`, `0` Sync Loss, WOT `3.000–7.500` cravado) | [15_etapa_v35b_rua](relatorios/15_etapa_v35b_validacao_rua_20min.md) | [v35b](historico_msq/v35b_seq_2step_full.msq) |
 
 ---
 
