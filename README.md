@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v35b-validado — 20,2 min de rua com 0 Sync Loss e WOT 3.000–7.500 RPM cravado`
+> **Estágio atual:** `v36 — Full Sequential + VE 20 min rua + Novo Mapa de Ponto (advTable1) + 2-Step Rolling Agressivo`
 
 ---
 
@@ -26,7 +26,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 ## Estrutura do Repositório
 
 - [`tune/ZX_EW10A_Speeduino.msq`](tune/ZX_EW10A_Speeduino.msq) — Mapa ativo que evolui a cada commit (use `git log -p tune/ZX_EW10A_Speeduino.msq` para inspecionar o diff exato entre qualquer versão).
-- [`historico_msq/`](historico_msq/) — Snapshots `.msq` nomeados de todas as versões (`v25` → `v35b`), prontos para carregar no TunerStudio.
+- [`historico_msq/`](historico_msq/) — Snapshots `.msq` nomeados de todas as versões (`v25` → `v36`), prontos para carregar no TunerStudio.
 - [`relatorios/`](relatorios/) — Relatório técnico detalhado de cada etapa de evolução.
 - [`tabelas_ve/`](tabelas_ve/) — Tabelas VE propostas (`.csv`) e auditorias célula a célula.
 - [`datalogs/`](datalogs/) — Todos os 40 DataLogs `.mlg` gravados no carro, organizados por etapa.
@@ -55,6 +55,8 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | `v35b` | 16/12/2026 | Full Seq | **Atual:** VE `v35` + **2-Step mais forte** (`Full` cut, `-9°`, `+25% fuel`), ponto intocado | [14_etapa_v35b](relatorios/14_etapa_v35b_2step_full_cut.md) | [v35b](historico_msq/v35b_seq_2step_full.msq) |
 
 | `v35b-validado` | 19/12/2026 | Full Seq | 5 novos logs (**20,2 min rua**, `7.146 RPM`, `0` Sync Loss, WOT `3.000–7.500` cravado) | [15_etapa_v35b_rua](relatorios/15_etapa_v35b_validacao_rua_20min.md) | [v35b](historico_msq/v35b_seq_2step_full.msq) |
+
+| `v36` | 19/12/2026 | **Full Seq** | **Atual:** VE rua (`60` cél.), **novo mapa de ponto** (`advTable1` + `idleAdv ±6°`) e **2-Step Rolling agressivo** (`-8°`, `+25%`, `65–100%`) | [16_etapa_v36](relatorios/16_etapa_v36_ignicao_ve_e_2step_rolling.md) | [v36](historico_msq/v36_com_ponto_seq.msq) |
 
 ---
 
