@@ -2,7 +2,7 @@
 
 Repositório de versionamento e documentação técnica completa da calibração de injeção eletrônica programável **Speeduino v0.4 (Firmware 2024.02)** via **TunerStudio MS Lite 3.3** em um **Citroën ZX** com conjunto mecânico completo do **Citroën C4 2.0 16V Flex (motor PSA EW10A aspirado, taxa 10,8:1 original)**.
 
-> **Estágio atual:** `v36 — Full Sequential + VE 20 min rua + Novo Mapa de Ponto (advTable1) + 2-Step Rolling Agressivo`
+> **Estágio atual:** `v36-validado` — 19,9 min de rua com novo ponto (`87%` VE em `±5%`, 5 colunas WOT com `0,0%` erro, 2-Step `Rolling` com `39` cortes)
 
 ---
 
@@ -29,7 +29,7 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 - [`historico_msq/`](historico_msq/) — Snapshots `.msq` nomeados de todas as versões (`v25` → `v36`), prontos para carregar no TunerStudio.
 - [`relatorios/`](relatorios/) — Relatório técnico detalhado de cada etapa de evolução.
 - [`tabelas_ve/`](tabelas_ve/) — Tabelas VE propostas (`.csv`) e auditorias célula a célula.
-- [`datalogs/`](datalogs/) — Todos os 40 DataLogs `.mlg` gravados no carro, organizados por etapa.
+- [`datalogs/`](datalogs/) — Todos os 42 DataLogs `.mlg` gravados no carro, organizados por etapa.
 - [`tunerstudio/`](tunerstudio/) — Definição oficial `mainController.ini` (Speeduino 2024.02) e atributos do veículo (`vehicle.properties`).
 - [`scripts/analisar_log.py`](scripts/analisar_log.py) — Script Python para diagnóstico automático de saúde do motor, análise de VE e auditoria de mapas `.msq`.
 
@@ -57,6 +57,8 @@ Ficha técnica completa: [relatorios/00_ficha_tecnica_ZX_EW10A.md](relatorios/00
 | `v35b-validado` | 19/12/2026 | Full Seq | 5 novos logs (**20,2 min rua**, `7.146 RPM`, `0` Sync Loss, WOT `3.000–7.500` cravado) | [15_etapa_v35b_rua](relatorios/15_etapa_v35b_validacao_rua_20min.md) | [v35b](historico_msq/v35b_seq_2step_full.msq) |
 
 | `v36` | 19/12/2026 | **Full Seq** | **Atual:** VE rua (`60` cél.), **novo mapa de ponto** (`advTable1` + `idleAdv ±6°`) e **2-Step Rolling agressivo** (`-8°`, `+25%`, `65–100%`) | [16_etapa_v36](relatorios/16_etapa_v36_ignicao_ve_e_2step_rolling.md) | [v36](historico_msq/v36_com_ponto_seq.msq) |
+
+| `v36-validado` | 19/12/2026 | **Full Seq** | **Atual:** 2 logs de rua `v36` (`19,9 min`, **`87%` VE em `±5%`**, 5 faixas WOT em `0,0%`, 2-Step `39` cortes) | [17_etapa_v36_val](relatorios/17_etapa_v36_validacao_rua_20min.md) | [v36](historico_msq/v36_com_ponto_seq.msq) |
 
 ---
 
